@@ -685,6 +685,15 @@
         </div>
 
         <div class="guide">
+          <a class="guide-link" id="btnWelcome" href="gioi-thieu.html" style="margin-bottom: 10px">
+            <span class="txt">
+              <span class="big">Nhân viên mới? Xem giới thiệu Bepharco</span>
+              <span class="small"
+                >Câu chuyện công ty, rồi hướng dẫn chấm công – nghỉ phép (HRM) và email</span
+              >
+            </span>
+            <span class="arrow">→</span>
+          </a>
           <a class="guide-link" id="btnGuide" href="huong-dan-mail.html">
             <span class="txt">
               <span class="big">Mới nhận máy? Hướng dẫn đăng nhập email</span>
@@ -741,6 +750,8 @@
         teamsLabel: "Microsoft Teams",
         // Tên file trang hướng dẫn đăng nhập email (để cùng thư mục với trang này)
         guideUrl: "huong-dan-mail.html",
+        // Tên file trang giới thiệu dành cho nhân viên mới
+        welcomeUrl: "gioi-thieu.html",
 
         // Zalo: khong dung link nua (de tranh lo so dien thoai dang text/href).
         // Lien he Zalo hien thuc hien qua anh QR tinh chen truc tiep trong HTML ben duoi.
@@ -810,6 +821,8 @@
       // để khi bấm "← Liên hệ phòng CNTT" quay lại, mã thiết bị / ngày bàn giao vẫn hiện đúng.
       document.getElementById("btnGuide").href =
         CONFIG.guideUrl + window.location.search;
+      document.getElementById("btnWelcome").href =
+        CONFIG.welcomeUrl + window.location.search;
       document.getElementById("teamsLabel").textContent = CONFIG.teamsLabel;
 
       document.getElementById("hoursT1").textContent = CONFIG.hoursWeekday;
